@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --gold: #C9A66B;
+  --navy: #1E3A5F;
+  --cream: #F8F5F0;
+  --warm-white: #FDFCFA;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: var(--warm-white);
+}
+
+[data-hydration-error] {
+  display: none !important;
+}
