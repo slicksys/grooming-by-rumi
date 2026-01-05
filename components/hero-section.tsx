@@ -7,8 +7,21 @@ import { Star, Award } from 'lucide-react'
 
 export default function HeroSection() {
   return (
-    <section className="relative min-h-screen flex items-center pt-20 bg-gradient-to-br from-cream to-warm-white">
-      <div className="max-w-6xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-12 items-center">
+    <section className="relative min-h-screen flex items-center pt-20">
+      {/* Background Image */}
+      <div className="absolute inset-0 z-0">
+        <Image
+          src="/CujoCosmoLarge.jpg"
+          alt="Beautifully groomed dogs"
+          fill
+          className="object-cover"
+          priority
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-navy/90 via-navy/70 to-transparent" />
+      </div>
+      
+      <div className="relative z-10 max-w-6xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-12 items-center">
+        {/* Left side - Title */}
         <motion.div
           initial={{ opacity: 0, x: -30 }}
           animate={{ opacity: 1, x: 0 }}
@@ -19,49 +32,45 @@ export default function HeroSection() {
             <span className="text-gold font-medium">Certified Pet Stylist</span>
           </div>
           
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-navy leading-tight mb-6">
+          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
             Luxury Grooming for Your <span className="text-gold">Beloved</span> Pet
           </h1>
-          
-          <p className="text-gray-600 text-lg mb-6">
-            Experience premium pet styling only available at Grooming by Rumi. Rumi was trained and certified at Merryfield Academy under USA Dog Grooming Champions and has over 14 years of pet styling experience. Rumi is truly talented and a competent pet stylist. You can be sure she will deliver high quality in a safe environment. Your loved one deserves the best.
-          </p>
           
           <div className="flex items-center gap-2 mb-8">
             {[1,2,3,4,5].map((i) => (
               <Star key={i} className="w-5 h-5 fill-gold text-gold" />
             ))}
-            <span className="text-gray-600 ml-2">5-Star Reviews</span>
+            <span className="text-gray-200 ml-2">5-Star Reviews</span>
           </div>
           
           <div className="flex flex-wrap gap-4">
-            <Link href="/contact" className="bg-gold text-white px-8 py-3 rounded-full font-semibold hover:bg-navy transition-all shadow-lg hover:shadow-xl">
+            <Link href="/contact" className="bg-gold text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-navy transition-all shadow-lg hover:shadow-xl">
               Book Appointment
             </Link>
-            <Link href="/services" className="border-2 border-navy text-navy px-8 py-3 rounded-full font-semibold hover:bg-navy hover:text-white transition-all">
+            <Link href="/services" className="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-navy transition-all">
               View Services
             </Link>
           </div>
         </motion.div>
         
+        {/* Right side - Description */}
         <motion.div
           initial={{ opacity: 0, x: 30 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="relative"
+          className="bg-white/95 backdrop-blur-sm p-8 rounded-2xl shadow-2xl"
         >
-          <div className="relative aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl">
-            <Image
-              src="/GroomingStudio.png"
-              alt="Rumiko Lane's professional grooming studio"
-              fill
-              className="object-cover"
-              priority
-            />
-          </div>
-          <div className="absolute -bottom-4 -left-4 bg-white p-4 rounded-xl shadow-lg">
-            <p className="text-sm text-gray-500">Serving</p>
-            <p className="font-semibold text-navy">Buford & Alpharetta, GA</p>
+          <p className="text-gray-700 text-lg leading-relaxed mb-6">
+            Experience premium pet styling only available at Grooming by Rumi. Rumi was trained and certified at Merryfield Academy under USA Dog Grooming Champions and has over 14 years of pet styling experience. Rumi is truly talented and a competent pet stylist. You can be sure she will deliver high quality in a safe environment. Your loved one deserves the best.
+          </p>
+          <div className="flex items-center gap-3">
+            <div className="w-12 h-12 rounded-full overflow-hidden relative">
+              <Image src="/rumisasha.jpg" alt="Rumi with pet" fill className="object-cover" />
+            </div>
+            <div>
+              <p className="font-semibold text-navy">Rumiko Lane</p>
+              <p className="text-sm text-gray-500">Serving Buford & Alpharetta, GA</p>
+            </div>
           </div>
         </motion.div>
       </div>

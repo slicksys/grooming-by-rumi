@@ -7,7 +7,7 @@ const services = ['Basic Bath & Brush', 'Full Grooming Package', 'Nail & Paw Car
 const times = ['9:00 AM', '10:00 AM', '11:00 AM', '1:00 PM', '2:00 PM', '3:00 PM', '4:00 PM']
 
 export default function AppointmentForm() {
-  const [formData, setFormData] = useState({ name: '', email: '', phone: '', petName: '', petBreed: '', service: '', preferredDate: '', preferredTime: '', notes: '' })
+  const [formData, setFormData] = useState({ name: '', email: '', phone: '', petName: '', petBreed: '', petColor: '', petWeight: '', isVaccinated: false, service: '', preferredDate: '', preferredTime: '', notes: '' })
   const [loading, setLoading] = useState(false)
   const [success, setSuccess] = useState(false)
 
@@ -23,11 +23,11 @@ export default function AppointmentForm() {
       })
       
       const subject = encodeURIComponent(`Appointment Request from ${formData?.name ?? 'Client'} for ${formData?.petName ?? 'Pet'}`)
-      const body = encodeURIComponent(`APPOINTMENT REQUEST\n\nClient: ${formData?.name ?? ''}\nEmail: ${formData?.email ?? ''}\nPhone: ${formData?.phone ?? ''}\n\nPet Name: ${formData?.petName ?? ''}\nBreed: ${formData?.petBreed ?? ''}\n\nService: ${formData?.service ?? ''}\nPreferred Date: ${formData?.preferredDate ?? ''}\nPreferred Time: ${formData?.preferredTime ?? ''}\n\nNotes: ${formData?.notes ?? 'None'}`)
+      const body = encodeURIComponent(`APPOINTMENT REQUEST\n\nClient: ${formData?.name ?? ''}\nEmail: ${formData?.email ?? ''}\nPhone: ${formData?.phone ?? ''}\n\nPet Name: ${formData?.petName ?? ''}\nBreed: ${formData?.petBreed ?? ''}\nColor: ${formData?.petColor ?? ''}\nWeight: ${formData?.petWeight ?? ''}\nVaccinated: ${formData?.isVaccinated ? 'Yes' : 'No'}\n\nService: ${formData?.service ?? ''}\nPreferred Date: ${formData?.preferredDate ?? ''}\nPreferred Time: ${formData?.preferredTime ?? ''}\n\nNotes: ${formData?.notes ?? 'None'}`)
       window.open(`https://mail.google.com/mail/?view=cm&to=rumikolane@gmail.com&su=${subject}&body=${body}`, '_blank')
       
       setSuccess(true)
-      setFormData({ name: '', email: '', phone: '', petName: '', petBreed: '', service: '', preferredDate: '', preferredTime: '', notes: '' })
+      setFormData({ name: '', email: '', phone: '', petName: '', petBreed: '', petColor: '', petWeight: '', isVaccinated: false, service: '', preferredDate: '', preferredTime: '', notes: '' })
     } catch (err) {
       console.error(err)
     } finally {
@@ -72,6 +72,20 @@ export default function AppointmentForm() {
         <div>
           <label className="block text-sm font-medium text-navy mb-1">Breed *</label>
           <input type="text" required value={formData?.petBreed ?? ''} onChange={(e) => setFormData({ ...formData, petBreed: e.target.value })} className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gold focus:border-transparent" />
+        </div>
+      </div>
+      <div className="grid sm:grid-cols-3 gap-4">
+        <div>
+          <label className="block text-sm font-medium text-navy mb-1">Color</label>
+          <input type="text" value={formData?.petColor ?? ''} onChange={(e) => setFormData({ ...formData, petColor: e.target.value })} placeholder="e.g., White, Brown" className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gold focus:border-transparent" />
+        </div>
+        <div>
+          <label className="block text-sm font-medium text-navy mb-1">Weight (lbs)</label>
+          <input type="text" value={formData?.petWeight ?? ''} onChange={(e) => setFormData({ ...formData, petWeight: e.target.value })} placeholder="e.g., 15 lbs" className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gold focus:border-transparent" />
+        </div>
+        <div className="flex items-center pt-6">
+          <input type="checkbox" id="vaccinated" checked={formData?.isVaccinated ?? false} onChange={(e) => setFormData({ ...formData, isVaccinated: e.target.checked })} className="w-5 h-5 text-gold border-gray-300 rounded focus:ring-gold" />
+          <label htmlFor="vaccinated" className="ml-2 text-sm font-medium text-navy">Vaccinated</label>
         </div>
       </div>
       <div>

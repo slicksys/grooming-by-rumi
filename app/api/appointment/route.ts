@@ -6,7 +6,7 @@ export const dynamic = "force-dynamic"
 export async function POST(request: Request) {
   try {
     const body = await request.json()
-    const { name, email, phone, petName, petBreed, service, preferredDate, preferredTime, notes } = body ?? {}
+    const { name, email, phone, petName, petBreed, petColor, petWeight, isVaccinated, service, preferredDate, preferredTime, notes } = body ?? {}
     
     const appointment = await prisma.appointmentRequest.create({
       data: {
@@ -15,6 +15,9 @@ export async function POST(request: Request) {
         phone: phone ?? '',
         petName: petName ?? '',
         petBreed: petBreed ?? '',
+        petColor: petColor ?? null,
+        petWeight: petWeight ?? null,
+        isVaccinated: isVaccinated ?? false,
         service: service ?? '',
         preferredDate: preferredDate ?? '',
         preferredTime: preferredTime ?? '',

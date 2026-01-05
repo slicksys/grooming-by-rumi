@@ -28,6 +28,9 @@ model AppointmentRequest {
   phone        String
   petName      String
   petBreed     String
+  petColor     String?
+  petWeight    String?
+  isVaccinated Boolean  @default(false)
   service      String
   preferredDate String
   preferredTime String

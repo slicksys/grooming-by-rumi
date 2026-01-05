@@ -1185,9 +1185,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var next_image__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! next/image */ "(app-pages-browser)/../../../../opt/hostedapp/node/root/app/node_modules/next/dist/api/image.js");
 /* harmony import */ var framer_motion__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! framer-motion */ "(app-pages-browser)/../../../../opt/hostedapp/node/root/app/node_modules/framer-motion/dist/es/render/dom/motion.mjs");
 /* harmony import */ var react_intersection_observer__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! react-intersection-observer */ "(app-pages-browser)/../../../../opt/hostedapp/node/root/app/node_modules/react-intersection-observer/index.mjs");
-/* harmony import */ var _barrel_optimize_names_GraduationCap_Heart_Trophy_lucide_react__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! __barrel_optimize__?names=GraduationCap,Heart,Trophy!=!lucide-react */ "(app-pages-browser)/../../../../opt/hostedapp/node/root/app/node_modules/lucide-react/dist/esm/icons/trophy.js");
-/* harmony import */ var _barrel_optimize_names_GraduationCap_Heart_Trophy_lucide_react__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! __barrel_optimize__?names=GraduationCap,Heart,Trophy!=!lucide-react */ "(app-pages-browser)/../../../../opt/hostedapp/node/root/app/node_modules/lucide-react/dist/esm/icons/graduation-cap.js");
-/* harmony import */ var _barrel_optimize_names_GraduationCap_Heart_Trophy_lucide_react__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! __barrel_optimize__?names=GraduationCap,Heart,Trophy!=!lucide-react */ "(app-pages-browser)/../../../../opt/hostedapp/node/root/app/node_modules/lucide-react/dist/esm/icons/heart.js");
+/* harmony import */ var _barrel_optimize_names_GraduationCap_Heart_Sparkles_Trophy_lucide_react__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! __barrel_optimize__?names=GraduationCap,Heart,Sparkles,Trophy!=!lucide-react */ "(app-pages-browser)/../../../../opt/hostedapp/node/root/app/node_modules/lucide-react/dist/esm/icons/trophy.js");
+/* harmony import */ var _barrel_optimize_names_GraduationCap_Heart_Sparkles_Trophy_lucide_react__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! __barrel_optimize__?names=GraduationCap,Heart,Sparkles,Trophy!=!lucide-react */ "(app-pages-browser)/../../../../opt/hostedapp/node/root/app/node_modules/lucide-react/dist/esm/icons/graduation-cap.js");
+/* harmony import */ var _barrel_optimize_names_GraduationCap_Heart_Sparkles_Trophy_lucide_react__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! __barrel_optimize__?names=GraduationCap,Heart,Sparkles,Trophy!=!lucide-react */ "(app-pages-browser)/../../../../opt/hostedapp/node/root/app/node_modules/lucide-react/dist/esm/icons/heart.js");
+/* harmony import */ var _barrel_optimize_names_GraduationCap_Heart_Sparkles_Trophy_lucide_react__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! __barrel_optimize__?names=GraduationCap,Heart,Sparkles,Trophy!=!lucide-react */ "(app-pages-browser)/../../../../opt/hostedapp/node/root/app/node_modules/lucide-react/dist/esm/icons/sparkles.js");
 /* __next_internal_client_entry_do_not_use__ default auto */ 
 var _s = $RefreshSig$();
 
@@ -1206,226 +1207,399 @@ function AboutPreview() {
         className: "py-20 bg-cream",
         children: /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
             className: "max-w-6xl mx-auto px-4",
-            children: /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(framer_motion__WEBPACK_IMPORTED_MODULE_4__.motion.div, {
-                initial: {
-                    opacity: 0,
-                    y: 30
-                },
-                animate: inView ? {
-                    opacity: 1,
-                    y: 0
-                } : {},
-                transition: {
-                    duration: 0.6
-                },
-                className: "grid md:grid-cols-2 gap-12 items-center",
-                children: [
-                    /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
-                        className: "relative",
-                        children: /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
-                            className: "relative aspect-square max-w-md mx-auto rounded-2xl overflow-hidden shadow-xl",
-                            children: /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(next_image__WEBPACK_IMPORTED_MODULE_2__["default"], {
-                                src: "/businessCard.jpg",
-                                alt: "Rumiko Lane business card",
-                                fill: true,
-                                className: "object-cover"
+            children: [
+                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(framer_motion__WEBPACK_IMPORTED_MODULE_4__.motion.div, {
+                    initial: {
+                        opacity: 0,
+                        y: 30
+                    },
+                    animate: inView ? {
+                        opacity: 1,
+                        y: 0
+                    } : {},
+                    transition: {
+                        duration: 0.6
+                    },
+                    className: "grid md:grid-cols-2 gap-12 items-center mb-20",
+                    children: [
+                        /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
+                            className: "relative",
+                            children: /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
+                                className: "relative aspect-square max-w-md mx-auto rounded-2xl overflow-hidden shadow-xl",
+                                children: /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(next_image__WEBPACK_IMPORTED_MODULE_2__["default"], {
+                                    src: "/rumi-and-sophie.jpg",
+                                    alt: "Rumi with a happy client",
+                                    fill: true,
+                                    className: "object-cover"
+                                }, void 0, false, {
+                                    fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                    lineNumber: 24,
+                                    columnNumber: 15
+                                }, this)
                             }, void 0, false, {
                                 fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
                                 lineNumber: 23,
-                                columnNumber: 15
+                                columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
                             lineNumber: 22,
-                            columnNumber: 13
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
+                            children: [
+                                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("h2", {
+                                    className: "text-3xl md:text-4xl font-bold text-navy mb-6",
+                                    children: [
+                                        "Meet ",
+                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("span", {
+                                            className: "text-gold",
+                                            children: "Rumi"
+                                        }, void 0, false, {
+                                            fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                            lineNumber: 35,
+                                            columnNumber: 20
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                    lineNumber: 34,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("p", {
+                                    className: "text-gray-600 mb-6",
+                                    children: "Rumiko Lane is a Certified Pet Stylist who graduated top of her class from Merryfield Academy, where she trained under USA Dog Grooming Champions. Her instructors recommended she join the USA grooming team—a testament to her exceptional skill."
+                                }, void 0, false, {
+                                    fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                    lineNumber: 38,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
+                                    className: "space-y-4 mb-8",
+                                    children: [
+                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
+                                            className: "flex items-start gap-3",
+                                            children: [
+                                                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(_barrel_optimize_names_GraduationCap_Heart_Sparkles_Trophy_lucide_react__WEBPACK_IMPORTED_MODULE_5__["default"], {
+                                                    className: "text-gold mt-1",
+                                                    size: 20
+                                                }, void 0, false, {
+                                                    fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                                    lineNumber: 44,
+                                                    columnNumber: 17
+                                                }, this),
+                                                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
+                                                    children: [
+                                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("p", {
+                                                            className: "font-semibold text-navy",
+                                                            children: "Champion-Level Training"
+                                                        }, void 0, false, {
+                                                            fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                                            lineNumber: 46,
+                                                            columnNumber: 19
+                                                        }, this),
+                                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("p", {
+                                                            className: "text-sm text-gray-500",
+                                                            children: "Trained by USA Dog Grooming Champions"
+                                                        }, void 0, false, {
+                                                            fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                                            lineNumber: 47,
+                                                            columnNumber: 19
+                                                        }, this)
+                                                    ]
+                                                }, void 0, true, {
+                                                    fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                                    lineNumber: 45,
+                                                    columnNumber: 17
+                                                }, this)
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                            lineNumber: 43,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
+                                            className: "flex items-start gap-3",
+                                            children: [
+                                                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(_barrel_optimize_names_GraduationCap_Heart_Sparkles_Trophy_lucide_react__WEBPACK_IMPORTED_MODULE_6__["default"], {
+                                                    className: "text-gold mt-1",
+                                                    size: 20
+                                                }, void 0, false, {
+                                                    fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                                    lineNumber: 51,
+                                                    columnNumber: 17
+                                                }, this),
+                                                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
+                                                    children: [
+                                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("p", {
+                                                            className: "font-semibold text-navy",
+                                                            children: "Top of Class Graduate"
+                                                        }, void 0, false, {
+                                                            fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                                            lineNumber: 53,
+                                                            columnNumber: 19
+                                                        }, this),
+                                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("p", {
+                                                            className: "text-sm text-gray-500",
+                                                            children: "Merryfield Academy certified"
+                                                        }, void 0, false, {
+                                                            fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                                            lineNumber: 54,
+                                                            columnNumber: 19
+                                                        }, this)
+                                                    ]
+                                                }, void 0, true, {
+                                                    fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                                    lineNumber: 52,
+                                                    columnNumber: 17
+                                                }, this)
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                            lineNumber: 50,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
+                                            className: "flex items-start gap-3",
+                                            children: [
+                                                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(_barrel_optimize_names_GraduationCap_Heart_Sparkles_Trophy_lucide_react__WEBPACK_IMPORTED_MODULE_7__["default"], {
+                                                    className: "text-gold mt-1",
+                                                    size: 20
+                                                }, void 0, false, {
+                                                    fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                                    lineNumber: 58,
+                                                    columnNumber: 17
+                                                }, this),
+                                                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
+                                                    children: [
+                                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("p", {
+                                                            className: "font-semibold text-navy",
+                                                            children: "Calm, Loving Environment"
+                                                        }, void 0, false, {
+                                                            fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                                            lineNumber: 60,
+                                                            columnNumber: 19
+                                                        }, this),
+                                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("p", {
+                                                            className: "text-sm text-gray-500",
+                                                            children: "No kennels—pets are pampered throughout"
+                                                        }, void 0, false, {
+                                                            fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                                            lineNumber: 61,
+                                                            columnNumber: 19
+                                                        }, this)
+                                                    ]
+                                                }, void 0, true, {
+                                                    fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                                    lineNumber: 59,
+                                                    columnNumber: 17
+                                                }, this)
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                            lineNumber: 57,
+                                            columnNumber: 15
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                    lineNumber: 42,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(next_link__WEBPACK_IMPORTED_MODULE_1__["default"], {
+                                    href: "/about",
+                                    className: "inline-flex items-center gap-2 text-gold font-semibold hover:text-navy transition-colors",
+                                    children: "Learn More About Rumi →"
+                                }, void 0, false, {
+                                    fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                    lineNumber: 66,
+                                    columnNumber: 13
+                                }, this)
+                            ]
+                        }, void 0, true, {
+                            fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                            lineNumber: 33,
+                            columnNumber: 11
                         }, this)
-                    }, void 0, false, {
-                        fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
-                        lineNumber: 21,
-                        columnNumber: 11
-                    }, this),
-                    /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
-                        children: [
-                            /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("h2", {
-                                className: "text-3xl md:text-4xl font-bold text-navy mb-6",
-                                children: [
-                                    "Meet ",
-                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("span", {
-                                        className: "text-gold",
-                                        children: "Rumi"
-                                    }, void 0, false, {
-                                        fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
-                                        lineNumber: 34,
-                                        columnNumber: 20
-                                    }, this)
-                                ]
-                            }, void 0, true, {
-                                fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
-                                lineNumber: 33,
-                                columnNumber: 13
-                            }, this),
-                            /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("p", {
-                                className: "text-gray-600 mb-6",
-                                children: "Rumiko Lane is a Certified Pet Stylist who graduated top of her class from Merryfield Academy, where she trained under USA Dog Grooming Champions. Her instructors recommended she join the USA grooming team—a testament to her exceptional skill."
+                    ]
+                }, void 0, true, {
+                    fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                    lineNumber: 16,
+                    columnNumber: 9
+                }, this),
+                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(framer_motion__WEBPACK_IMPORTED_MODULE_4__.motion.div, {
+                    initial: {
+                        opacity: 0,
+                        y: 30
+                    },
+                    animate: inView ? {
+                        opacity: 1,
+                        y: 0
+                    } : {},
+                    transition: {
+                        duration: 0.6,
+                        delay: 0.2
+                    },
+                    className: "grid md:grid-cols-2 gap-12 items-center",
+                    children: [
+                        /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
+                            className: "order-2 md:order-1",
+                            children: [
+                                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("h2", {
+                                    className: "text-3xl md:text-4xl font-bold text-navy mb-6",
+                                    children: [
+                                        "Our ",
+                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("span", {
+                                            className: "text-gold",
+                                            children: "Studio"
+                                        }, void 0, false, {
+                                            fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                            lineNumber: 81,
+                                            columnNumber: 19
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                    lineNumber: 80,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("p", {
+                                    className: "text-gray-600 mb-6",
+                                    children: "Step into a fully equipped, modern grooming studio designed with your pet's comfort and safety in mind. Our space features professional-grade grooming tables, state-of-the-art bathing stations, and high-velocity dryers for efficient, stress-free grooming sessions."
+                                }, void 0, false, {
+                                    fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                    lineNumber: 84,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
+                                    className: "space-y-4",
+                                    children: [
+                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
+                                            className: "flex items-start gap-3",
+                                            children: [
+                                                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(_barrel_optimize_names_GraduationCap_Heart_Sparkles_Trophy_lucide_react__WEBPACK_IMPORTED_MODULE_8__["default"], {
+                                                    className: "text-gold mt-1",
+                                                    size: 20
+                                                }, void 0, false, {
+                                                    fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                                    lineNumber: 90,
+                                                    columnNumber: 17
+                                                }, this),
+                                                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
+                                                    children: [
+                                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("p", {
+                                                            className: "font-semibold text-navy",
+                                                            children: "Modern Equipment"
+                                                        }, void 0, false, {
+                                                            fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                                            lineNumber: 92,
+                                                            columnNumber: 19
+                                                        }, this),
+                                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("p", {
+                                                            className: "text-sm text-gray-500",
+                                                            children: "Professional-grade tools for superior results"
+                                                        }, void 0, false, {
+                                                            fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                                            lineNumber: 93,
+                                                            columnNumber: 19
+                                                        }, this)
+                                                    ]
+                                                }, void 0, true, {
+                                                    fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                                    lineNumber: 91,
+                                                    columnNumber: 17
+                                                }, this)
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                            lineNumber: 89,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
+                                            className: "flex items-start gap-3",
+                                            children: [
+                                                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(_barrel_optimize_names_GraduationCap_Heart_Sparkles_Trophy_lucide_react__WEBPACK_IMPORTED_MODULE_7__["default"], {
+                                                    className: "text-gold mt-1",
+                                                    size: 20
+                                                }, void 0, false, {
+                                                    fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                                    lineNumber: 97,
+                                                    columnNumber: 17
+                                                }, this),
+                                                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
+                                                    children: [
+                                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("p", {
+                                                            className: "font-semibold text-navy",
+                                                            children: "Stress-Free Environment"
+                                                        }, void 0, false, {
+                                                            fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                                            lineNumber: 99,
+                                                            columnNumber: 19
+                                                        }, this),
+                                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("p", {
+                                                            className: "text-sm text-gray-500",
+                                                            children: "Quiet, calm atmosphere for anxious pets"
+                                                        }, void 0, false, {
+                                                            fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                                            lineNumber: 100,
+                                                            columnNumber: 19
+                                                        }, this)
+                                                    ]
+                                                }, void 0, true, {
+                                                    fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                                    lineNumber: 98,
+                                                    columnNumber: 17
+                                                }, this)
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                            lineNumber: 96,
+                                            columnNumber: 15
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                    lineNumber: 88,
+                                    columnNumber: 13
+                                }, this)
+                            ]
+                        }, void 0, true, {
+                            fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                            lineNumber: 79,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
+                            className: "relative order-1 md:order-2",
+                            children: /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
+                                className: "relative aspect-[4/3] max-w-lg mx-auto rounded-2xl overflow-hidden shadow-xl",
+                                children: /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(next_image__WEBPACK_IMPORTED_MODULE_2__["default"], {
+                                    src: "/GroomingStudio.png",
+                                    alt: "Rumiko Lane's professional grooming studio",
+                                    fill: true,
+                                    className: "object-cover"
+                                }, void 0, false, {
+                                    fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                                    lineNumber: 108,
+                                    columnNumber: 15
+                                }, this)
                             }, void 0, false, {
                                 fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
-                                lineNumber: 37,
-                                columnNumber: 13
-                            }, this),
-                            /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
-                                className: "space-y-4 mb-8",
-                                children: [
-                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
-                                        className: "flex items-start gap-3",
-                                        children: [
-                                            /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(_barrel_optimize_names_GraduationCap_Heart_Trophy_lucide_react__WEBPACK_IMPORTED_MODULE_5__["default"], {
-                                                className: "text-gold mt-1",
-                                                size: 20
-                                            }, void 0, false, {
-                                                fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
-                                                lineNumber: 43,
-                                                columnNumber: 17
-                                            }, this),
-                                            /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
-                                                children: [
-                                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("p", {
-                                                        className: "font-semibold text-navy",
-                                                        children: "Champion-Level Training"
-                                                    }, void 0, false, {
-                                                        fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
-                                                        lineNumber: 45,
-                                                        columnNumber: 19
-                                                    }, this),
-                                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("p", {
-                                                        className: "text-sm text-gray-500",
-                                                        children: "Trained by USA Dog Grooming Champions"
-                                                    }, void 0, false, {
-                                                        fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
-                                                        lineNumber: 46,
-                                                        columnNumber: 19
-                                                    }, this)
-                                                ]
-                                            }, void 0, true, {
-                                                fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
-                                                lineNumber: 44,
-                                                columnNumber: 17
-                                            }, this)
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
-                                        lineNumber: 42,
-                                        columnNumber: 15
-                                    }, this),
-                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
-                                        className: "flex items-start gap-3",
-                                        children: [
-                                            /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(_barrel_optimize_names_GraduationCap_Heart_Trophy_lucide_react__WEBPACK_IMPORTED_MODULE_6__["default"], {
-                                                className: "text-gold mt-1",
-                                                size: 20
-                                            }, void 0, false, {
-                                                fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
-                                                lineNumber: 50,
-                                                columnNumber: 17
-                                            }, this),
-                                            /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
-                                                children: [
-                                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("p", {
-                                                        className: "font-semibold text-navy",
-                                                        children: "Top of Class Graduate"
-                                                    }, void 0, false, {
-                                                        fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
-                                                        lineNumber: 52,
-                                                        columnNumber: 19
-                                                    }, this),
-                                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("p", {
-                                                        className: "text-sm text-gray-500",
-                                                        children: "Merryfield Academy certified"
-                                                    }, void 0, false, {
-                                                        fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
-                                                        lineNumber: 53,
-                                                        columnNumber: 19
-                                                    }, this)
-                                                ]
-                                            }, void 0, true, {
-                                                fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
-                                                lineNumber: 51,
-                                                columnNumber: 17
-                                            }, this)
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
-                                        lineNumber: 49,
-                                        columnNumber: 15
-                                    }, this),
-                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
-                                        className: "flex items-start gap-3",
-                                        children: [
-                                            /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(_barrel_optimize_names_GraduationCap_Heart_Trophy_lucide_react__WEBPACK_IMPORTED_MODULE_7__["default"], {
-                                                className: "text-gold mt-1",
-                                                size: 20
-                                            }, void 0, false, {
-                                                fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
-                                                lineNumber: 57,
-                                                columnNumber: 17
-                                            }, this),
-                                            /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
-                                                children: [
-                                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("p", {
-                                                        className: "font-semibold text-navy",
-                                                        children: "Calm, Loving Environment"
-                                                    }, void 0, false, {
-                                                        fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
-                                                        lineNumber: 59,
-                                                        columnNumber: 19
-                                                    }, this),
-                                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("p", {
-                                                        className: "text-sm text-gray-500",
-                                                        children: "No kennels—pets are pampered throughout"
-                                                    }, void 0, false, {
-                                                        fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
-                                                        lineNumber: 60,
-                                                        columnNumber: 19
-                                                    }, this)
-                                                ]
-                                            }, void 0, true, {
-                                                fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
-                                                lineNumber: 58,
-                                                columnNumber: 17
-                                            }, this)
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
-                                        lineNumber: 56,
-                                        columnNumber: 15
-                                    }, this)
-                                ]
-                            }, void 0, true, {
-                                fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
-                                lineNumber: 41,
-                                columnNumber: 13
-                            }, this),
-                            /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(next_link__WEBPACK_IMPORTED_MODULE_1__["default"], {
-                                href: "/about",
-                                className: "inline-flex items-center gap-2 text-gold font-semibold hover:text-navy transition-colors",
-                                children: "Learn More About Rumi →"
-                            }, void 0, false, {
-                                fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
-                                lineNumber: 65,
+                                lineNumber: 107,
                                 columnNumber: 13
                             }, this)
-                        ]
-                    }, void 0, true, {
-                        fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
-                        lineNumber: 32,
-                        columnNumber: 11
-                    }, this)
-                ]
-            }, void 0, true, {
-                fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
-                lineNumber: 15,
-                columnNumber: 9
-            }, this)
-        }, void 0, false, {
+                        }, void 0, false, {
+                            fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                            lineNumber: 106,
+                            columnNumber: 11
+                        }, this)
+                    ]
+                }, void 0, true, {
+                    fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
+                    lineNumber: 73,
+                    columnNumber: 9
+                }, this)
+            ]
+        }, void 0, true, {
             fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/about-preview.tsx",
             lineNumber: 14,
             columnNumber: 7
@@ -1998,209 +2172,245 @@ __webpack_require__.r(__webpack_exports__);
 
 function HeroSection() {
     return /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("section", {
-        className: "relative min-h-screen flex items-center pt-20 bg-gradient-to-br from-cream to-warm-white",
-        children: /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
-            className: "max-w-6xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-12 items-center",
-            children: [
-                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(framer_motion__WEBPACK_IMPORTED_MODULE_3__.motion.div, {
-                    initial: {
-                        opacity: 0,
-                        x: -30
-                    },
-                    animate: {
-                        opacity: 1,
-                        x: 0
-                    },
-                    transition: {
-                        duration: 0.6
-                    },
-                    children: [
-                        /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
-                            className: "flex items-center gap-2 mb-4",
-                            children: [
-                                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(_barrel_optimize_names_Award_Star_lucide_react__WEBPACK_IMPORTED_MODULE_4__["default"], {
-                                    className: "text-gold",
-                                    size: 24
-                                }, void 0, false, {
-                                    fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
-                                    lineNumber: 18,
-                                    columnNumber: 13
-                                }, this),
-                                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("span", {
-                                    className: "text-gold font-medium",
-                                    children: "Certified Pet Stylist"
-                                }, void 0, false, {
-                                    fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
-                                    lineNumber: 19,
-                                    columnNumber: 13
-                                }, this)
-                            ]
-                        }, void 0, true, {
-                            fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
-                            lineNumber: 17,
-                            columnNumber: 11
-                        }, this),
-                        /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("h1", {
-                            className: "text-4xl md:text-5xl lg:text-6xl font-bold text-navy leading-tight mb-6",
-                            children: [
-                                "Luxury Grooming for Your ",
-                                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("span", {
-                                    className: "text-gold",
-                                    children: "Beloved"
-                                }, void 0, false, {
-                                    fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
-                                    lineNumber: 23,
-                                    columnNumber: 38
-                                }, this),
-                                " Pet"
-                            ]
-                        }, void 0, true, {
-                            fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
-                            lineNumber: 22,
-                            columnNumber: 11
-                        }, this),
-                        /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("p", {
-                            className: "text-gray-600 text-lg mb-6",
-                            children: "Experience premium pet styling only available at Grooming by Rumi. Rumi was trained and certified at Merryfield Academy under USA Dog Grooming Champions and has over 14 years of pet styling experience. Rumi is truly talented and a competent pet stylist. You can be sure she will deliver high quality in a safe environment. Your loved one deserves the best."
-                        }, void 0, false, {
-                            fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
-                            lineNumber: 26,
-                            columnNumber: 11
-                        }, this),
-                        /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
-                            className: "flex items-center gap-2 mb-8",
-                            children: [
-                                [
-                                    1,
-                                    2,
-                                    3,
-                                    4,
-                                    5
-                                ].map((i)=>/*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(_barrel_optimize_names_Award_Star_lucide_react__WEBPACK_IMPORTED_MODULE_5__["default"], {
-                                        className: "w-5 h-5 fill-gold text-gold"
-                                    }, i, false, {
+        className: "relative min-h-screen flex items-center pt-20",
+        children: [
+            /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
+                className: "absolute inset-0 z-0",
+                children: [
+                    /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(next_image__WEBPACK_IMPORTED_MODULE_2__["default"], {
+                        src: "/CujoCosmoLarge.jpg",
+                        alt: "Beautifully groomed dogs",
+                        fill: true,
+                        className: "object-cover",
+                        priority: true
+                    }, void 0, false, {
+                        fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
+                        lineNumber: 13,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
+                        className: "absolute inset-0 bg-gradient-to-r from-navy/90 via-navy/70 to-transparent"
+                    }, void 0, false, {
+                        fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
+                        lineNumber: 20,
+                        columnNumber: 9
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
+                lineNumber: 12,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
+                className: "relative z-10 max-w-6xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-12 items-center",
+                children: [
+                    /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(framer_motion__WEBPACK_IMPORTED_MODULE_3__.motion.div, {
+                        initial: {
+                            opacity: 0,
+                            x: -30
+                        },
+                        animate: {
+                            opacity: 1,
+                            x: 0
+                        },
+                        transition: {
+                            duration: 0.6
+                        },
+                        children: [
+                            /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
+                                className: "flex items-center gap-2 mb-4",
+                                children: [
+                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(_barrel_optimize_names_Award_Star_lucide_react__WEBPACK_IMPORTED_MODULE_4__["default"], {
+                                        className: "text-gold",
+                                        size: 24
+                                    }, void 0, false, {
+                                        fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
+                                        lineNumber: 31,
+                                        columnNumber: 13
+                                    }, this),
+                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("span", {
+                                        className: "text-gold font-medium",
+                                        children: "Certified Pet Stylist"
+                                    }, void 0, false, {
                                         fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
                                         lineNumber: 32,
-                                        columnNumber: 15
-                                    }, this)),
-                                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("span", {
-                                    className: "text-gray-600 ml-2",
-                                    children: "5-Star Reviews"
-                                }, void 0, false, {
-                                    fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
-                                    lineNumber: 34,
-                                    columnNumber: 13
-                                }, this)
-                            ]
-                        }, void 0, true, {
-                            fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
-                            lineNumber: 30,
-                            columnNumber: 11
-                        }, this),
-                        /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
-                            className: "flex flex-wrap gap-4",
-                            children: [
-                                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(next_link__WEBPACK_IMPORTED_MODULE_1__["default"], {
-                                    href: "/contact",
-                                    className: "bg-gold text-white px-8 py-3 rounded-full font-semibold hover:bg-navy transition-all shadow-lg hover:shadow-xl",
-                                    children: "Book Appointment"
-                                }, void 0, false, {
-                                    fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
-                                    lineNumber: 38,
-                                    columnNumber: 13
-                                }, this),
-                                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(next_link__WEBPACK_IMPORTED_MODULE_1__["default"], {
-                                    href: "/services",
-                                    className: "border-2 border-navy text-navy px-8 py-3 rounded-full font-semibold hover:bg-navy hover:text-white transition-all",
-                                    children: "View Services"
-                                }, void 0, false, {
-                                    fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
-                                    lineNumber: 41,
-                                    columnNumber: 13
-                                }, this)
-                            ]
-                        }, void 0, true, {
-                            fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
-                            lineNumber: 37,
-                            columnNumber: 11
-                        }, this)
-                    ]
-                }, void 0, true, {
-                    fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
-                    lineNumber: 12,
-                    columnNumber: 9
-                }, this),
-                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(framer_motion__WEBPACK_IMPORTED_MODULE_3__.motion.div, {
-                    initial: {
-                        opacity: 0,
-                        x: 30
-                    },
-                    animate: {
-                        opacity: 1,
-                        x: 0
-                    },
-                    transition: {
-                        duration: 0.6,
-                        delay: 0.2
-                    },
-                    className: "relative",
-                    children: [
-                        /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
-                            className: "relative aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl",
-                            children: /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(next_image__WEBPACK_IMPORTED_MODULE_2__["default"], {
-                                src: "/GroomingStudio.png",
-                                alt: "Rumiko Lane's professional grooming studio",
-                                fill: true,
-                                className: "object-cover",
-                                priority: true
+                                        columnNumber: 13
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
+                                lineNumber: 30,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("h1", {
+                                className: "text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6",
+                                children: [
+                                    "Luxury Grooming for Your ",
+                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("span", {
+                                        className: "text-gold",
+                                        children: "Beloved"
+                                    }, void 0, false, {
+                                        fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
+                                        lineNumber: 36,
+                                        columnNumber: 38
+                                    }, this),
+                                    " Pet"
+                                ]
+                            }, void 0, true, {
+                                fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
+                                lineNumber: 35,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
+                                className: "flex items-center gap-2 mb-8",
+                                children: [
+                                    [
+                                        1,
+                                        2,
+                                        3,
+                                        4,
+                                        5
+                                    ].map((i)=>/*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(_barrel_optimize_names_Award_Star_lucide_react__WEBPACK_IMPORTED_MODULE_5__["default"], {
+                                            className: "w-5 h-5 fill-gold text-gold"
+                                        }, i, false, {
+                                            fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
+                                            lineNumber: 41,
+                                            columnNumber: 15
+                                        }, this)),
+                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("span", {
+                                        className: "text-gray-200 ml-2",
+                                        children: "5-Star Reviews"
+                                    }, void 0, false, {
+                                        fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
+                                        lineNumber: 43,
+                                        columnNumber: 13
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
+                                lineNumber: 39,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
+                                className: "flex flex-wrap gap-4",
+                                children: [
+                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(next_link__WEBPACK_IMPORTED_MODULE_1__["default"], {
+                                        href: "/contact",
+                                        className: "bg-gold text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-navy transition-all shadow-lg hover:shadow-xl",
+                                        children: "Book Appointment"
+                                    }, void 0, false, {
+                                        fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
+                                        lineNumber: 47,
+                                        columnNumber: 13
+                                    }, this),
+                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(next_link__WEBPACK_IMPORTED_MODULE_1__["default"], {
+                                        href: "/services",
+                                        className: "border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-navy transition-all",
+                                        children: "View Services"
+                                    }, void 0, false, {
+                                        fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
+                                        lineNumber: 50,
+                                        columnNumber: 13
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
+                                lineNumber: 46,
+                                columnNumber: 11
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
+                        lineNumber: 25,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(framer_motion__WEBPACK_IMPORTED_MODULE_3__.motion.div, {
+                        initial: {
+                            opacity: 0,
+                            x: 30
+                        },
+                        animate: {
+                            opacity: 1,
+                            x: 0
+                        },
+                        transition: {
+                            duration: 0.6,
+                            delay: 0.2
+                        },
+                        className: "bg-white/95 backdrop-blur-sm p-8 rounded-2xl shadow-2xl",
+                        children: [
+                            /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("p", {
+                                className: "text-gray-700 text-lg leading-relaxed mb-6",
+                                children: "Experience premium pet styling only available at Grooming by Rumi. Rumi was trained and certified at Merryfield Academy under USA Dog Grooming Champions and has over 14 years of pet styling experience. Rumi is truly talented and a competent pet stylist. You can be sure she will deliver high quality in a safe environment. Your loved one deserves the best."
                             }, void 0, false, {
                                 fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
-                                lineNumber: 54,
-                                columnNumber: 13
+                                lineNumber: 63,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
+                                className: "flex items-center gap-3",
+                                children: [
+                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
+                                        className: "w-12 h-12 rounded-full overflow-hidden relative",
+                                        children: /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)(next_image__WEBPACK_IMPORTED_MODULE_2__["default"], {
+                                            src: "/rumisasha.jpg",
+                                            alt: "Rumi with pet",
+                                            fill: true,
+                                            className: "object-cover"
+                                        }, void 0, false, {
+                                            fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
+                                            lineNumber: 68,
+                                            columnNumber: 15
+                                        }, this)
+                                    }, void 0, false, {
+                                        fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
+                                        lineNumber: 67,
+                                        columnNumber: 13
+                                    }, this),
+                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
+                                        children: [
+                                            /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("p", {
+                                                className: "font-semibold text-navy",
+                                                children: "Rumiko Lane"
+                                            }, void 0, false, {
+                                                fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
+                                                lineNumber: 71,
+                                                columnNumber: 15
+                                            }, this),
+                                            /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("p", {
+                                                className: "text-sm text-gray-500",
+                                                children: "Serving Buford & Alpharetta, GA"
+                                            }, void 0, false, {
+                                                fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
+                                                lineNumber: 72,
+                                                columnNumber: 15
+                                            }, this)
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
+                                        lineNumber: 70,
+                                        columnNumber: 13
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
+                                lineNumber: 66,
+                                columnNumber: 11
                             }, this)
-                        }, void 0, false, {
-                            fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
-                            lineNumber: 53,
-                            columnNumber: 11
-                        }, this),
-                        /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("div", {
-                            className: "absolute -bottom-4 -left-4 bg-white p-4 rounded-xl shadow-lg",
-                            children: [
-                                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("p", {
-                                    className: "text-sm text-gray-500",
-                                    children: "Serving"
-                                }, void 0, false, {
-                                    fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
-                                    lineNumber: 63,
-                                    columnNumber: 13
-                                }, this),
-                                /*#__PURE__*/ (0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxDEV)("p", {
-                                    className: "font-semibold text-navy",
-                                    children: "Buford & Alpharetta, GA"
-                                }, void 0, false, {
-                                    fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
-                                    lineNumber: 64,
-                                    columnNumber: 13
-                                }, this)
-                            ]
-                        }, void 0, true, {
-                            fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
-                            lineNumber: 62,
-                            columnNumber: 11
-                        }, this)
-                    ]
-                }, void 0, true, {
-                    fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
-                    lineNumber: 47,
-                    columnNumber: 9
-                }, this)
-            ]
-        }, void 0, true, {
-            fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
-            lineNumber: 11,
-            columnNumber: 7
-        }, this)
-    }, void 0, false, {
+                        ]
+                    }, void 0, true, {
+                        fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
+                        lineNumber: 57,
+                        columnNumber: 9
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
+                lineNumber: 23,
+                columnNumber: 7
+            }, this)
+        ]
+    }, void 0, true, {
         fileName: "/home/ubuntu/rumiko_lane_grooming/nextjs_space/components/hero-section.tsx",
         lineNumber: 10,
         columnNumber: 5

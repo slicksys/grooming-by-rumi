@@ -12,16 +12,8 @@
       "static/chunks/ceb5afef-d98ad726377d3148.js",
       "static/chunks/156-aba436caa11fbb25.js",
       "static/chunks/main-app-f896963268641fe0.js",
-      "static/css/d4f19741135944c1.css",
+      "static/css/bdc61777e6deeab9.css",
       "static/chunks/app/layout-6eabc0d13a9dc5fe.js"
-    ],
-    "/contact/page": [
-      "static/chunks/webpack-d2cf98d9cef4ff37.js",
-      "static/chunks/ceb5afef-d98ad726377d3148.js",
-      "static/chunks/156-aba436caa11fbb25.js",
-      "static/chunks/main-app-f896963268641fe0.js",
-      "static/chunks/859-fa47267a44ae5921.js",
-      "static/chunks/app/contact/page-63d40653a970a79c.js"
     ],
     "/about/page": [
       "static/chunks/webpack-d2cf98d9cef4ff37.js",
@@ -30,7 +22,15 @@
       "static/chunks/main-app-f896963268641fe0.js",
       "static/chunks/859-fa47267a44ae5921.js",
       "static/chunks/405-31f24fb3fe5022d4.js",
-      "static/chunks/app/about/page-20b9eaf2f96c25c2.js"
+      "static/chunks/app/about/page-acdcc816861157c2.js"
+    ],
+    "/contact/page": [
+      "static/chunks/webpack-d2cf98d9cef4ff37.js",
+      "static/chunks/ceb5afef-d98ad726377d3148.js",
+      "static/chunks/156-aba436caa11fbb25.js",
+      "static/chunks/main-app-f896963268641fe0.js",
+      "static/chunks/859-fa47267a44ae5921.js",
+      "static/chunks/app/contact/page-c1669a833413e7cf.js"
     ],
     "/page": [
       "static/chunks/webpack-d2cf98d9cef4ff37.js",
@@ -39,7 +39,7 @@
       "static/chunks/main-app-f896963268641fe0.js",
       "static/chunks/859-fa47267a44ae5921.js",
       "static/chunks/405-31f24fb3fe5022d4.js",
-      "static/chunks/app/page-b5a07da556c7373d.js"
+      "static/chunks/app/page-598f0e33706fe52b.js"
     ],
     "/services/page": [
       "static/chunks/webpack-d2cf98d9cef4ff37.js",
@@ -47,7 +47,8 @@
       "static/chunks/156-aba436caa11fbb25.js",
       "static/chunks/main-app-f896963268641fe0.js",
       "static/chunks/859-fa47267a44ae5921.js",
-      "static/chunks/app/services/page-97cf231ce41a2613.js"
+      "static/chunks/405-31f24fb3fe5022d4.js",
+      "static/chunks/app/services/page-4514f0e54f87403a.js"
     ]
   }
 }

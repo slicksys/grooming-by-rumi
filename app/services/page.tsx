@@ -1,6 +1,7 @@
 import Header from '@/components/header'
 import Footer from '@/components/footer'
 import Link from 'next/link'
+import Image from 'next/image'
 import { Droplets, Scissors, PawPrint, Sparkles, Wind, Bug, Package, CheckCircle } from 'lucide-react'
 
 export const metadata = {
@@ -88,8 +89,42 @@ export default function ServicesPage() {
         </div>
       </section>
       
+      {/* Gallery of groomed pets */}
+      <section className="py-16 bg-white">
+        <div className="max-w-6xl mx-auto px-4">
+          <h2 className="text-3xl font-bold text-navy text-center mb-4">Our <span className="text-gold">Happy Clients</span></h2>
+          <p className="text-gray-600 text-center mb-12 max-w-2xl mx-auto">See the beautiful results of Rumi&apos;s expert grooming.</p>
+          
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+            <div className="relative aspect-square rounded-xl overflow-hidden shadow-lg">
+              <Image src="/superdog.jpg" alt="Beautiful Bernese Mountain Dog" fill className="object-cover hover:scale-105 transition-transform duration-300" />
+            </div>
+            <div className="relative aspect-square rounded-xl overflow-hidden shadow-lg">
+              <Image src="/riley.jpg" alt="Riley after grooming" fill className="object-cover hover:scale-105 transition-transform duration-300" />
+            </div>
+            <div className="relative aspect-square rounded-xl overflow-hidden shadow-lg">
+              <Image src="/AlsoRiley.jpg" alt="Riley looking handsome" fill className="object-cover hover:scale-105 transition-transform duration-300" />
+            </div>
+            <div className="relative aspect-square rounded-xl overflow-hidden shadow-lg">
+              <Image src="/cute.jpg" alt="Adorable pup with bow" fill className="object-cover hover:scale-105 transition-transform duration-300" />
+            </div>
+            <div className="relative aspect-square rounded-xl overflow-hidden shadow-lg">
+              <Image src="/poodle.jpg" alt="Poodle grooming" fill className="object-cover hover:scale-105 transition-transform duration-300" />
+            </div>
+            <div className="relative aspect-square rounded-xl overflow-hidden shadow-lg">
+              <Image src="/cosmo.jpg" alt="Cosmo looking fabulous" fill className="object-cover hover:scale-105 transition-transform duration-300" />
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section className="py-12 bg-cream text-center">
-        <p className="text-gray-600 mb-4">Prices may vary based on breed, coat condition, and size. Contact for a personalized quote.</p>
+        <p className="text-gray-500 text-sm max-w-3xl mx-auto mb-2 px-4">
+          * All prices listed are approximate and subject to change based on size, weight, breed, and condition of pet&apos;s coat. Please contact us for a personalized quote.
+        </p>
+        <p className="text-gray-500 text-sm max-w-3xl mx-auto mb-4 px-4">
+          * References are available on request or see for yourself, <a href="https://www.instagram.com/rumiyperro/?hl=en" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-navy underline font-medium">visit my portfolio</a>.
+        </p>
         <Link href="/contact" className="bg-gold text-white px-8 py-3 rounded-full font-semibold hover:bg-navy transition-all inline-block">
           Book Your Appointment
         </Link>

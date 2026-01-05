@@ -48,9 +48,32 @@ export default function AboutPage() {
         </div>
       </section>
       
+      {/* Gallery Section - Rumi's Love for Pets */}
+      <section className="py-16 bg-navy">
+        <div className="max-w-6xl mx-auto px-4">
+          <h2 className="text-3xl font-bold text-white text-center mb-4">A True <span className="text-gold">Pet Lover</span></h2>
+          <p className="text-gray-300 text-center mb-12 max-w-2xl mx-auto">Every pet that visits Rumi receives personalized attention and care. Here are some of our happy clients!</p>
+          
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div className="relative aspect-square rounded-xl overflow-hidden shadow-lg">
+              <Image src="/rumi-and-blizzard.jpg" alt="Rumi with Blizzard" fill className="object-cover hover:scale-105 transition-transform duration-300" />
+            </div>
+            <div className="relative aspect-square rounded-xl overflow-hidden shadow-lg">
+              <Image src="/rumi-and-sasha.jpg" alt="Rumi with Sasha" fill className="object-cover hover:scale-105 transition-transform duration-300" />
+            </div>
+            <div className="relative aspect-square rounded-xl overflow-hidden shadow-lg">
+              <Image src="/rumi-and-sophie2.jpg" alt="Rumi with Sophie" fill className="object-cover hover:scale-105 transition-transform duration-300" />
+            </div>
+            <div className="relative aspect-square rounded-xl overflow-hidden shadow-lg">
+              <Image src="/rumi-and-sophie.jpg" alt="Beautifully groomed Cosmo" fill className="object-cover hover:scale-105 transition-transform duration-300" />
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section className="py-16 bg-white">
         <div className="max-w-6xl mx-auto px-4">
-          <h2 className="text-3xl font-bold text-navy text-center mb-12">Why Choose <span className="text-gold">Rumi</span></h2>
+          <h2 className="text-3xl font-bold text-navy text-center mb-12">Why Choose <span className="text-gold">Grooming by Rumi</span></h2>
           
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
